@@ -1,4 +1,7 @@
 ## Step 1 - Get the genomes
+
+Pre-made files for this step can be found in `hero_example/genomes`
+
 This example utilizes a 2013 dataset of 616 _Streptococcus pneumoniae_ whole-genomes obtained from this paper by Croucher et al: [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725542/](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725542/). Accession IDs for each genome can be found in its Supplementary Material 2.
 
 ### Step 1a - Download the genomes

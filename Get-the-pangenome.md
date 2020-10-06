@@ -18,3 +18,5 @@ A description of the options we added:
 `-v`                - verbose output. Useful for diagnosing a failed run.
 
 `-f roary_results`  - Designates the output folder. Here the output folder will be `roary_results`
+
+**NOTE:** If your computer can support it, it is **highly** recommended to add the `-p X` argument to increase the number of threads used where `X` is the number of threads.
